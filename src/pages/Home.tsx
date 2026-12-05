@@ -4,6 +4,7 @@ import "./Home.css";
 import gympic5 from "../assets/FHgympic5.webp";
 import grainyBackground from "../assets/grainyBackground.png";
 import { googleReviews, googleReviewsLink } from "../data";
+import PricingPreview from "../components/PricingPreview";
 
 import BCW from "../assets/BCW.png";
 import NASM from "../assets/NASM.png";
@@ -167,6 +168,8 @@ function Home() {
           </div>
         </div>
       </section>
+
+      <PricingPreview localizedPath={localizedPath} />
 
       <section className="audience-section">
         <div className="audience-inner">

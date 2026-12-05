@@ -117,6 +117,7 @@ function Services() {
   useEffect(() => {
     if (window.location.hash) {
       const section = document.querySelector(window.location.hash);
+      if (section instanceof HTMLDetailsElement) section.open = true;
       if (section) {
         setTimeout(() => {
           section.scrollIntoView({ behavior: "smooth", block: "start" });
